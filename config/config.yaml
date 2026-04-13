@@ -1,0 +1,25 @@
+app:
+  name: "inventory"
+  mode: "dev"
+
+jwt:
+  secret: "supersecretkey"
+  expire: 3600
+
+database:
+  user_db:
+    host: "127.0.0.1"
+    port: 3306
+    user: "root"
+    password: "root"
+    dbname: "user_db"
+  order_db:
+    host: "127.0.0.1"
+    port: 3306
+    user: "root"
+    password: "root"
+    dbname: "order_db"
+
+rpc:
+  user_rpc: "127.0.0.1:8888"
+  order_rpc: "127.0.0.1:9999"
